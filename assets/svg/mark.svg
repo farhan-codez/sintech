@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Sintim badge mark">
+  <!-- Grille plate: octagon with cut corners -->
+  <path d="M16 6 H48 L58 16 V48 L48 58 H16 L6 48 V16 Z"
+        stroke="currentColor" stroke-width="3.5" stroke-linejoin="miter"/>
+  <!-- Angular S, rotationally symmetric about (32,32) -->
+  <path d="M42 18 H25 L20 23 V27 L25 32 H39 L44 37 V41 L39 46 H22"
+        stroke="currentColor" stroke-width="5" stroke-linejoin="miter" stroke-linecap="square"/>
+</svg>
