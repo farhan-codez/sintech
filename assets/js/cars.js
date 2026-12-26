@@ -17,7 +17,7 @@
      workshop services, so send it to the services page instead. */
   var CAR_SERVICES = { rent: true, buy: true, '': true };
   if (service && !CAR_SERVICES[service]) {
-    window.location.replace('services.html#' + encodeURIComponent(service));
+    window.location.replace('services#' + encodeURIComponent(service));
     return;
   }
 
@@ -88,7 +88,7 @@
           '<h2 class="car-card__name">' + c.name + '</h2>' +
           '<p class="car-card__spec">' + c.year + ' &middot; ' + c.transmission + ' &middot; ' + c.seats + ' seats</p>' +
           priceHTML +
-          '<a class="link-arrow car-card__cta" href="car-' + c.id + '.html">View details<span aria-hidden="true">-</span></a>' +
+          '<a class="link-arrow car-card__cta" href="car-' + c.id + '">View details<span aria-hidden="true">-</span></a>' +
         '</div>';
 
       grid.appendChild(card);

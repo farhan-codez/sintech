@@ -1,0 +1,22 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/services", "destination": "/services.html" },
+    { "source": "/cars", "destination": "/cars.html" },
+    { "source": "/partners", "destination": "/partners.html" },
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/car-mercedes-s-class", "destination": "/car-mercedes-s-class.html" },
+    { "source": "/car-bmw-7-series", "destination": "/car-bmw-7-series.html" },
+    { "source": "/car-range-rover-vogue", "destination": "/car-range-rover-vogue.html" },
+    { "source": "/car-mercedes-gle", "destination": "/car-mercedes-gle.html" },
+    { "source": "/car-porsche-911", "destination": "/car-porsche-911.html" },
+    { "source": "/car-toyota-land-cruiser", "destination": "/car-toyota-land-cruiser.html" },
+    { "source": "/car-mercedes-v-class", "destination": "/car-mercedes-v-class.html" },
+    { "source": "/car-ford-ranger", "destination": "/car-ford-ranger.html" },
+    { "source": "/car-bmw-4-series", "destination": "/car-bmw-4-series.html" }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false
+}
