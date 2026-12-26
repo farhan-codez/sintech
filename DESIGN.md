@@ -300,8 +300,7 @@ expensive - placeholder frames will prove the layout but not the feel.
 6. ~~`cars.html`~~ ✓ - filtering, sorting, intent-aware pricing, empty state
 7. ~~`services`, `partners`, `about`, `contact`~~ ✓ - all six pages live
 8. ~~Logo SVG + favicon~~ ✓ - octagon grille plate with angular "S"
-9. Stock photography - **hero only** (`assets/img/hero/hero.jpg`). Cars and
-   services still use "Photo pending" panels. Biggest remaining quality lever.
+9. Stock photography - ✓ complete. Hero uses Pexels stand-in (`assets/img/hero/hero.jpg`). All 9 fleet photos wired in from `assets/img/fleet/` across `cars.html`, `index.html`, and all 9 car detail pages.
 10. ~~Responsive, accessibility and reduced-motion pass~~ ✓ - see the audit
     table in [`README.md`](README.md); 7 real bugs found and fixed
 11. ~~Design-quality pass~~ ✓ - `impeccable detect` over all six pages (118
@@ -320,5 +319,4 @@ a visible focus ring, text resize swept at 150% and 200%, a themed error state
 that stays silent until interaction, and `prefers-reduced-motion` fully
 honoured.
 
-**Remaining: step 9 only** - cars and services photography. The hero uses a
-Pexels stand-in; everything else is a "Photo pending" panel.
+**Remaining: none** - all build steps complete. Hero uses a Pexels stand-in pending a real Sintim night shot; all fleet photography is wired in.

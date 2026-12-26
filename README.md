@@ -48,9 +48,9 @@ and work either way.
 | Placeholder | Current value | Replace with |
 |---|---|---|
 | `assets/img/hero/hero.jpg` | Stock stand-in (see source below) | Night shot of a real Sintim car - single key light, black paint, landscape |
-| Fleet photos ×3 (home) | `.car-card__ph` boxes reading "Photo pending" | One photo per listed car, 4:3 crop |
-| Fleet photos (cars page) ×9 | same `.car-card__ph` boxes | same, one photo per listed car |
-| Service photos ×7 | none yet, step 5 | Detail/action shots per service |
+| Fleet photos ×3 (home) | `assets/img/fleet/` — one photo per listed car, wired in | Done |
+| Fleet photos (cars page) ×9 | `assets/img/fleet/` — one photo per listed car, wired in | Done |
+| Service photos ×7 | n/a — service rows use SVG icons, not photos | n/a |
 | WhatsApp number | `+233 24 123 4567` - `wa.me/233241234567` | Real number, in **32** places across the six pages: header + footer on every page, hero, CTAs, contact channels, and 9 per-car `Enquire` links. Search for `233241234567`. |
 | Phone | `+233 24 123 4567` | Real number |
 | Email | `info@sintimluxuryrides.com` | Real address |
@@ -161,4 +161,4 @@ value. **118 findings - 81 remaining, all three categories accounted for:**
   yet shown in the UI.
 - Partner logos: `partners.html` uses a typographic brand wall of makes we
   carry. Swap in real partner logos if the client supplies them.
-- Photography: step 9 - hero only, cars and services still "Photo pending".
+- Photography: step 9 - complete. All 9 fleet photos wired into `cars.html`, `index.html`, and all 9 car detail pages from `assets/img/fleet/`. Hero still uses the Pexels stand-in pending a real Sintim night shot.
