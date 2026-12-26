@@ -1528,3 +1528,105 @@ body[data-intent="buy"] .car-card__buy {
 .car-card:hover .car-card__media img {
   transform: scale(1.05);
 }
+
+/* -- 13 Admin panel ------------------------------------------------------- */
+
+.admin__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: start;
+}
+
+@media (max-width: 899px) {
+  .admin__grid { grid-template-columns: minmax(0, 1fr); gap: clamp(16px, 4vw, 24px); }
+}
+
+.admin__form-card,
+.admin__list-card {
+  background: var(--carbon);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+  padding: clamp(24px, 4vw, 40px);
+}
+
+.admin__section-title {
+  font-family: var(--font-display);
+  font-stretch: expanded;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  line-height: 1.05;
+  letter-spacing: .01em;
+  margin-bottom: 24px;
+}
+
+.admin__form {
+  display: grid;
+  gap: 18px;
+}
+
+.admin__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+@media (max-width: 599px) {
+  .admin__row { grid-template-columns: 1fr; }
+}
+
+.field__req {
+  color: var(--alert);
+}
+
+.admin__actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.admin__list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.admin__car-list {
+  display: grid;
+  gap: 14px;
+}
+
+.admin__car-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px;
+  background: var(--night);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+}
+
+.admin__car-info h3 {
+  font-family: var(--font-display);
+  font-stretch: normal;
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 0 0 4px 0;
+}
+
+.admin__car-meta,
+.admin__car-pricing {
+  margin: 0;
+  font-size: .875rem;
+  color: var(--muted);
+}
+
+.admin__car-pricing {
+  color: var(--bone);
+  font-variant-numeric: tabular-nums;
+}

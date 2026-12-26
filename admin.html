@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin - Sintim Luxury Rides</title>
+<meta name="description" content="Manage fleet vehicles and site content for Sintim Luxury Rides.">
+
+<meta property="og:title" content="Admin - Sintim Luxury Rides">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://farhan-codez.github.io/sintech/admin.html">
+<meta property="og:image" content="https://farhan-codez.github.io/sintech/assets/img/hero/hero.jpg">
+<meta property="og:site_name" content="Sintim Luxury Rides">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Admin - Sintim Luxury Rides">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===================================================== Header -->
+
+<header class="site-header" id="site-header">
+  <div class="site-header__inner container">
+
+    <a class="brand" href="index.html">
+      <img class="brand__mark" src="assets/svg/mark.svg" alt="" width="38" height="38">
+      <span class="brand__text">
+        <span class="brand__name">Sintim</span>
+        <span class="brand__sub">Luxury Rides</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a class="nav__link" href="index.html">Home</a>
+      <a class="nav__link" href="services.html">Our Services</a>
+      <a class="nav__link" href="cars.html">Our Cars</a>
+      <a class="nav__link" href="partners.html">Partners</a>
+      <a class="nav__link" href="about.html">About Us</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+    </nav>
+
+    <a href="index.html" class="btn btn--outline header__wa" style="margin-left: 12px;">
+      <span style="margin-right: 6px;">&lt;</span> Back to site
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button"
+            aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- ================================================== Page head -->
+
+  <section class="page-head reveal">
+    <div class="container">
+      <h1 class="page-head__title">Fleet admin</h1>
+      <p class="page-head__lede reveal">
+        Add, edit, and remove vehicles. Export your fleet to <code>assets/data/cars.json</code>
+        and commit to GitHub to publish changes live.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================================================== Admin -->
+
+  <section class="section reveal">
+    <div class="container">
+
+      <div class="admin__grid">
+        <!-- Add/edit form -->
+        <div class="admin__form-card">
+          <h2 class="admin__section-title reveal">Add / edit vehicle</h2>
+
+          <form id="admin-car-form" class="admin__form">
+            <input type="hidden" id="admin-car-id">
+
+            <div class="field reveal-stagger">
+              <label for="admin-name">Vehicle name <span class="field__req">*</span></label>
+              <input id="admin-name" name="name" type="text" required
+                     placeholder="e.g. Mercedes-Benz S-Class">
+            </div>
+
+            <div class="field reveal-stagger">
+              <label for="admin-type">Body type</label>
+              <select id="admin-type" name="type">
+                <option value="sedan">Sedan</option>
+                <option value="suv">SUV</option>
+                <option value="coupe">Coupe</option>
+                <option value="pickup">Pickup</option>
+                <option value="van">Van</option>
+              </select>
+            </div>
+
+            <div class="field reveal-stagger">
+              <label for="admin-make">Make</label>
+              <input id="admin-make" name="make" type="text"
+                     placeholder="e.g. Mercedes-Benz">
+            </div>
+
+            <div class="admin__row reveal-stagger">
+              <div class="field">
+                <label for="admin-year">Year</label>
+                <input id="admin-year" name="year" type="number" min="1990" max="2030"
+                       placeholder="2023">
+              </div>
+              <div class="field">
+                <label for="admin-seats">Seats</label>
+                <input id="admin-seats" name="seats" type="number" min="1" max="20"
+                       placeholder="5">
+              </div>
+            </div>
+
+            <div class="admin__row reveal-stagger">
+              <div class="field">
+                <label for="admin-rate">Daily rate ($)</label>
+                <input id="admin-rate" name="rate" type="number" min="0" step="10"
+                       placeholder="180">
+              </div>
+              <div class="field">
+                <label for="admin-price">Sale price ($)</label>
+                <input id="admin-price" name="price" type="number" min="0" step="1000"
+                       placeholder="120000">
+              </div>
+            </div>
+
+            <div class="field reveal-stagger">
+              <label for="admin-image">Image path</label>
+              <input id="admin-image" name="image" type="text"
+                     placeholder="assets/img/fleet/Car Name.jpg">
+              <p class="contact-form__note">Relative to site root. File must exist in assets/img/fleet/.</p>
+            </div>
+
+            <div class="field reveal-stagger">
+              <label for="admin-description">Description</label>
+              <textarea id="admin-description" name="description" rows="4"
+                        placeholder="Tell buyers about this car..."></textarea>
+            </div>
+
+            <div class="field reveal-stagger">
+              <label for="admin-features">Features (comma-separated)</label>
+              <input id="admin-features" name="features" type="text"
+                     placeholder="Full service history, Automatic transmission, ...">
+            </div>
+
+            <div class="admin__actions reveal-stagger">
+              <button type="submit" id="admin-save-btn" class="btn btn--gold">Save vehicle</button>
+              <button type="button" id="admin-reset-btn" class="btn btn--outline">Clear form</button>
+              <button type="button" id="admin-delete-btn" class="btn btn--outline" style="color: var(--alert); border-color: var(--alert);">Delete vehicle</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Vehicle list -->
+        <div class="admin__list-card">
+          <div class="admin__list-header reveal">
+            <h2 class="admin__section-title">Fleet vehicles</h2>
+            <div class="admin__export-import reveal-stagger">
+              <button type="button" id="admin-export-btn" class="btn btn--outline">
+                Export cars.json
+              </button>
+              <label style="display: inline-block; margin-left: 8px;">
+                <input type="file" id="admin-import-file" accept=".json" style="display: none;">
+                Import cars.json
+              </label>
+            </div>
+          </div>
+
+          <div id="admin-car-list" class="admin__car-list">
+            <!-- Cars rendered by JS -->
+          </div>
+
+          <p id="admin-empty" class="contact-form__note reveal" hidden>
+            No vehicles in fleet. Add one using the form above.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================================================== Footer -->
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid reveal">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <img class="brand__mark" src="assets/svg/mark.svg" alt="" width="38" height="38">
+          <span class="brand__text">
+            <span class="brand__name">Sintim</span>
+            <span class="brand__sub">Luxury Rides</span>
+          </span>
+        </a>
+      </div>
+      <div>
+        <h2 class="footer__title">Admin notes</h2>
+        <ul class="footer__list reveal-stagger">
+          <li>Changes persist in browser localStorage.</li>
+          <li>Export cars.json and commit to GitHub to publish.</li>
+          <li>Re-import cars.json to reset to exported state.</li>
+          <li>Image paths must point to real files in assets/img/fleet/.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__base">
+      <p>&copy; 2026 Sintim Luxury Rides. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>
