@@ -1,4 +1,4 @@
-/* SINTIM Luxury Rides — shared behaviour
+﻿/* SINTIM Luxury Rides - shared behaviour
    Header solidifies on scroll · mobile drawer.
    The hero search bar submits natively; it needs no JavaScript. */
 

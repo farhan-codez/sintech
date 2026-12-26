@@ -1,4 +1,4 @@
-/* SINTIM Luxury Rides — car listing
+﻿/* SINTIM Luxury Rides - car listing
    Reads the hero search's query string, filters the grid, sorts, and
    handles the empty state. Works with no network; degrades to the full
    list if JavaScript is unavailable. */

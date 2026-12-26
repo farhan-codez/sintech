@@ -1,5 +1,5 @@
-/* ==========================================================================
-   SINTIM Luxury Rides — core stylesheet
+﻿/* ==========================================================================
+   SINTIM Luxury Rides - core stylesheet
    1 Tokens · 2 Reset · 3 Type · 4 Layout · 5 Controls · 6 Header
    7 Hero · 8 Search · 9 Sections · 10 Footer · 11 Motion
    ========================================================================== */
@@ -115,7 +115,7 @@ h1, h2, h3 { text-wrap: balance; }
 
 .section { padding-block: var(--section-y); }
 
-/* The section straight after the hero sits closer — the hero already
+/* The section straight after the hero sits closer - the hero already
    carries its own bottom breathing room. */
 .hero + .section { padding-top: clamp(56px, 7vw, 96px); }
 
@@ -123,7 +123,7 @@ h1, h2, h3 { text-wrap: balance; }
    section beneath it does not need a full section's worth of air. */
 .page-head + .section { padding-top: clamp(30px, 4vw, 52px); }
 
-/* Two stacked sections would otherwise carry 280px between them — keep the
+/* Two stacked sections would otherwise carry 280px between them - keep the
    rhythm to a single section's worth. */
 .section + .section { padding-top: 0; }
 
@@ -160,7 +160,7 @@ h1, h2, h3 { text-wrap: balance; }
   letter-spacing: .04em;
   /* normal, not nowrap: at 200% text resize (WCAG 1.4.4) a long label has to
      wrap rather than push the button past the viewport. Nothing wraps at
-     normal sizes — the containers are wide enough. */
+     normal sizes - the containers are wide enough. */
   white-space: normal;
   line-height: 1.25;
   transition: background-color .2s var(--ease),
@@ -183,7 +183,7 @@ h1, h2, h3 { text-wrap: balance; }
   color: var(--gold);
 }
 
-/* Text link that navigates — the only place an arrow is used.
+/* Text link that navigates - the only place an arrow is used.
    min-height satisfies WCAG 2.5.8 (24×24 target); these are standalone
    links, not text in a sentence, so the inline exception does not apply. */
 .link-arrow {
@@ -357,7 +357,7 @@ h1, h2, h3 { text-wrap: balance; }
     background: var(--night);
     transform: translateX(100%);
     /* visibility:hidden takes the closed drawer out of the tab order and the
-       accessibility tree — translateX alone leaves its links focusable while
+       accessibility tree - translateX alone leaves its links focusable while
        off-screen. The 0s/.38s delay keeps the slide-out animation visible. */
     visibility: hidden;
     transition: transform .38s var(--ease), visibility 0s linear .38s;
@@ -410,7 +410,7 @@ h1, h2, h3 { text-wrap: balance; }
   object-position: 58% 50%;
 }
 
-/* Scrim: fold the photograph into the night — left edge, bottom edge,
+/* Scrim: fold the photograph into the night - left edge, bottom edge,
    and a top band so the header always has something dark to sit on. */
 .hero__media::after {
   content: "";
@@ -432,7 +432,7 @@ h1, h2, h3 { text-wrap: balance; }
   pointer-events: none;
 }
 
-/* Placeholder art direction — replaced by photography in build step 9 */
+/* Placeholder art direction - replaced by photography in build step 9 */
 .hero__media--ph {
   background:
     radial-gradient(115% 85% at 76% 64%, rgba(200, 162, 75, .22), transparent 62%),
@@ -594,7 +594,7 @@ h1, h2, h3 { text-wrap: balance; }
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'><path d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23C8A24B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg>");
 }
 
-/* No outline:none here — the global :focus-visible gold ring is the only
+/* No outline:none here - the global :focus-visible gold ring is the only
    reliable cue inside the bar.
    :focus-within also has to carry its own indicator: while focus sits on the
    date input's native picker button (inside its shadow tree) the outer
@@ -748,14 +748,14 @@ option { background: var(--carbon); color: var(--bone); }
   margin-top: 4px;
 }
 
-/* Muted at rest — nine gold links in a grid would dilute the accent */
+/* Muted at rest - nine gold links in a grid would dilute the accent */
 .car-card__cta {
   margin-top: 14px;
   color: var(--muted);
 }
 .car-card__cta:hover { color: var(--gold); }
 
-/* Services — rows, not seven identical cards ------------------------------ */
+/* Services - rows, not seven identical cards ------------------------------ */
 
 .service-list { border-top: 1px solid var(--hairline); }
 
@@ -832,7 +832,7 @@ option { background: var(--carbon); color: var(--bone); }
   .service-row__arrow { display: none; }
 }
 
-/* Stats — quiet strip, not a "big number" hero ---------------------------- */
+/* Stats - quiet strip, not a "big number" hero ---------------------------- */
 
 .stats {
   border-block: 1px solid var(--hairline);
@@ -943,7 +943,7 @@ option { background: var(--carbon); color: var(--bone); }
   margin-top: clamp(20px, 3vw, 30px);
 }
 
-/* Filter bar — reuses .search__field so both bars read as one component */
+/* Filter bar - reuses .search__field so both bars read as one component */
 
 .filters {
   display: grid;
@@ -979,7 +979,7 @@ option { background: var(--carbon); color: var(--bone); }
 /* Hiding a card must beat .car-card's display:block */
 .car-card[hidden] { display: none; }
 
-/* Intent emphasis — the hero search's Service choice decides which figure leads */
+/* Intent emphasis - the hero search's Service choice decides which figure leads */
 body[data-intent="buy"] .car-card__price {
   color: var(--muted);
   font-size: 1rem;
@@ -1066,7 +1066,7 @@ body[data-intent="buy"] .car-card__buy {
 
 /* -- 14 Partners / About / Contact ---------------------------------------- */
 
-/* Two-column editorial rows, same rhythm as the services page — rows, not cards */
+/* Two-column editorial rows, same rhythm as the services page - rows, not cards */
 .who { border-top: 1px solid var(--hairline); }
 
 .who__row {
@@ -1088,7 +1088,7 @@ body[data-intent="buy"] .car-card__buy {
 
 .who__copy { color: var(--muted); max-width: 62ch; }
 
-/* Wordmark wall — stands in until real partner logos exist.
+/* Wordmark wall - stands in until real partner logos exist.
    Fixed column counts, not auto-fit: 8 items divide evenly by 4, 2 and 1,
    so the hairline background can never show through an empty cell. */
 .brand-wall {
@@ -1122,7 +1122,7 @@ body[data-intent="buy"] .car-card__buy {
 
 .brand-wall + .lede { margin-top: clamp(22px, 3vw, 32px); }
 
-/* Long-form prose — the measure sits on the paragraphs, not the block, so the
+/* Long-form prose - the measure sits on the paragraphs, not the block, so the
    block keeps the container's left rail instead of centring itself inside it. */
 .prose p {
   max-width: 66ch;
@@ -1186,14 +1186,14 @@ body[data-intent="buy"] .car-card__buy {
 .channel__value a:hover { color: var(--gold); }
 
 /* These are standalone links, not inline text in a sentence, so WCAG 2.5.8's
-   inline exception does not apply — pad them out to the 24px minimum. */
+   inline exception does not apply - pad them out to the 24px minimum. */
 .channel__value a {
   display: inline-block;
   padding-block: 4px;
   margin-block: -4px;
 }
 
-/* WhatsApp is the primary channel in this market — mark it without adding
+/* WhatsApp is the primary channel in this market - mark it without adding
    a second gold button beside the form's submit. */
 .channel--primary .channel__label { color: var(--gold); }
 .channel--primary .channel__value a { color: var(--gold); }
@@ -1241,7 +1241,7 @@ body[data-intent="buy"] .car-card__buy {
 .field select:focus,
 .field textarea:focus { border-color: var(--gold); }
 
-/* Invalid state — the browser's own bubble is the only message, so the field
+/* Invalid state - the browser's own bubble is the only message, so the field
    itself has to carry the signal in palette. :user-invalid waits for the
    visitor to have actually interacted, so nothing reads red on load. */
 .field input:user-invalid,
