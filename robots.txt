@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://farhan-codez.github.io/sintech/sitemap.xml
