@@ -1,5 +1,5 @@
 ﻿/* SINTIM Luxury Rides - shared behaviour
-   Header solidifies on scroll · mobile drawer.
+   Header solidifies on scroll · mobile drawer · scroll reveals · page transitions.
    The hero search bar submits natively; it needs no JavaScript. */
 
 (function () {
@@ -61,4 +61,68 @@
       wide.addEventListener('change', function (e) { if (e.matches) setNav(false); });
     }
   }
+
+  /* --- Scroll reveal ---------------------------------------------------- */
+
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!reduced) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+    document.querySelectorAll('.reveal, .reveal-stagger').forEach(function (el) {
+      observer.observe(el);
+    });
+  } else {
+    document.querySelectorAll('.reveal, .reveal-stagger').forEach(function (el) {
+      el.classList.add('is-visible');
+    });
+  }
+
+  /* --- Page transitions ------------------------------------------------- */
+
+  var transition = document.createElement('div');
+  transition.className = 'page-transition';
+  transition.innerHTML = '<div class="page-transition__bar"></div>';
+  document.body.appendChild(transition);
+
+  var links = document.querySelectorAll('a[href]');
+  links.forEach(function (link) {
+    var href = link.getAttribute('href');
+    // Skip external, anchor, mailto, tel, wa.me links
+    if (!href) return;
+    if (href.startsWith('http') || href.startsWith('mailto') ||
+        href.startsWith('tel') || href.startsWith('https') ||
+        href.startsWith('#') || href.startsWith('javascript:')) return;
+
+    link.addEventListener('click', function (e) {
+      var target = href;
+      // Only intercept same-origin navigation
+      try {
+        var url = new URL(target, window.location.origin);
+        if (url.origin !== window.location.origin) return;
+      } catch (err) { return; }
+
+      e.preventDefault();
+
+      transition.classList.add('is-active');
+
+      setTimeout(function () {
+        window.location.href = target;
+      }, 450);
+    });
+  });
+
+  // Fade out transition overlay on load
+  window.addEventListener('load', function () {
+    setTimeout(function () {
+      transition.classList.remove('is-active');
+    }, 300);
+  });
 })();

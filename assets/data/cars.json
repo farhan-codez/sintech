@@ -1,0 +1,197 @@
+{
+  "cars": [
+    {
+      "id": "mercedes-s-class",
+      "name": "Mercedes-Benz S-Class",
+      "type": "sedan",
+      "make": "mercedes",
+      "year": 2023,
+      "transmission": "Automatic",
+      "seats": 5,
+      "rate": 180,
+      "price": 120000,
+      "description": "The S-Class is the car that defines the segment. Rear-seat passengers get near-limousine space with climate controls of their own, while the front cabin keeps the driver connected and in command. Smooth, quiet, and built to cover long distances without fatigue - ideal for airport runs, business travel, or a night out in Accra.",
+      "features": [
+        "Full service history",
+        "Automatic transmission",
+        "5 seats, chauffeur-ready rear cabin",
+        "Comprehensive insurance included",
+        "Airport pick-up available",
+        "Weekly and monthly rates on request"
+      ],
+      "image": "assets/img/fleet/Mercedes-Benz S-Class.jpg"
+    },
+    {
+      "id": "bmw-7-series",
+      "name": "BMW 7 Series",
+      "type": "sedan",
+      "make": "bmw",
+      "year": 2022,
+      "transmission": "Automatic",
+      "seats": 5,
+      "rate": 160,
+      "price": 110000,
+      "description": "The 7 Series blends driver engagement with rear-seat luxury. The inline-six delivers smooth, linear power, while the cabin isolates occupants from the outside world. A natural choice for business travel or evenings out where arriving in comfort matters.",
+      "features": [
+        "Full service history",
+        "Automatic transmission",
+        "5 seats, executive rear cabin",
+        "Comprehensive insurance included",
+        "Airport pick-up available",
+        "Weekly and monthly rates on request"
+      ],
+      "image": "assets/img/fleet/BMW 7 Series.jpg"
+    },
+    {
+      "id": "range-rover-vogue",
+      "name": "Range Rover Vogue",
+      "type": "suv",
+      "make": "range-rover",
+      "year": 2023,
+      "transmission": "Automatic",
+      "seats": 5,
+      "rate": 200,
+      "price": 100000,
+      "description": "The Vogue is the Range Rover at its most composed - air suspension that irons out Accra's rougher roads, a cabin that feels like a private lounge, and the kind of road presence that makes an entrance before you even step out of the car.",
+      "features": [
+        "Full service history",
+        "Automatic transmission",
+        "5 seats, elevated SUV seating",
+        "Comprehensive insurance included",
+        "Airport pick-up available",
+        "Weekly and monthly rates on request"
+      ],
+      "image": "assets/img/fleet/Range Rover Vogue.jpg"
+    },
+    {
+      "id": "mercedes-gle",
+      "name": "Mercedes-Benz GLE",
+      "type": "suv",
+      "make": "mercedes",
+      "year": 2022,
+      "transmission": "Automatic",
+      "seats": 5,
+      "rate": 170,
+      "price": 95000,
+      "description": "The GLE is the practical luxury choice - spacious enough for a family or a small group, refined enough for a business meeting, and comfortable enough for long journeys. The kind of SUV that simply gets the job done without drawing attention to the effort.",
+      "features": [
+        "Full service history",
+        "Automatic transmission",
+        "5 seats, flexible cargo space",
+        "Comprehensive insurance included",
+        "Airport pick-up available",
+        "Weekly and monthly rates on request"
+      ],
+      "image": "assets/img/fleet/Mercedes-Benz GLE.jpg"
+    },
+    {
+      "id": "porsche-911",
+      "name": "Porsche 911",
+      "type": "coupe",
+      "make": "porsche",
+      "year": 2021,
+      "transmission": "Automatic",
+      "seats": 4,
+      "rate": 350,
+      "price": 145000,
+      "description": "The 911 needs no introduction. Rear-engine balance, razor-sharp steering, and a cabin built around the driver. Perfect for a special weekend, a coastal drive, or an occasion where arriving in style is the whole point.",
+      "features": [
+        "Full service history",
+        "Automatic transmission",
+        "4 seats, driver-focused cockpit",
+        "Comprehensive insurance included",
+        "Weekend and event rates on request",
+        "Chauffeur option available"
+      ],
+      "image": "assets/img/fleet/Porsche 911.jpg"
+    },
+    {
+      "id": "toyota-land-cruiser",
+      "name": "Toyota Land Cruiser",
+      "type": "suv",
+      "make": "toyota",
+      "year": 2023,
+      "transmission": "Automatic",
+      "seats": 7,
+      "rate": 220,
+      "price": 130000,
+      "description": "The Land Cruiser is the SUV that goes anywhere and comes back. Seven seats for group travel, genuine off-road ability, and a reputation for dependability that means you never have to worry about whether it will start in the morning.",
+      "features": [
+        "Full service history",
+        "Automatic transmission",
+        "7 seats, flexible cargo space",
+        "Comprehensive insurance included",
+        "Airport pick-up available",
+        "Weekly and monthly rates on request"
+      ],
+      "image": "assets/img/fleet/Toyota Land Cruiser.jpg"
+    },
+    {
+      "id": "mercedes-v-class",
+      "name": "Mercedes-Benz V-Class",
+      "type": "van",
+      "make": "mercedes",
+      "year": 2022,
+      "transmission": "Automatic",
+      "seats": 7,
+      "rate": 190,
+      "price": 88000,
+      "description": "The V-Class is the people carrier done properly - Mercedes refinement throughout, sliding rear doors for easy access, and enough space for seven passengers with their luggage. The default choice for airport transfers and group outings in Accra.",
+      "features": [
+        "Full service history",
+        "Automatic transmission",
+        "7 seats, sliding rear doors",
+        "Comprehensive insurance included",
+        "Airport pick-up available",
+        "Chauffeur option available"
+      ],
+      "image": "assets/img/fleet/Mercedes-Benz V-Class.jpg"
+    },
+    {
+      "id": "ford-ranger",
+      "name": "Ford Ranger",
+      "type": "pickup",
+      "make": "ford",
+      "year": 2023,
+      "transmission": "Automatic",
+      "seats": 5,
+      "rate": 130,
+      "price": 65000,
+      "description": "The Ranger is the practical choice - a proper pickup with a payload that handles real work, but refined enough to drive every day. Towing capacity, a tough bed, and a cabin that doesn't feel like a work truck.",
+      "features": [
+        "Full service history",
+        "Automatic transmission",
+        "5 seats, tough cargo bed",
+        "Comprehensive insurance included",
+        "Weekly and monthly rates on request",
+        "Airport pick-up available"
+      ],
+      "image": "assets/img/fleet/Ford Ranger.jpg"
+    },
+    {
+      "id": "bmw-4-series",
+      "name": "BMW 4 Series",
+      "type": "coupe",
+      "make": "bmw",
+      "year": 2022,
+      "transmission": "Automatic",
+      "seats": 4,
+      "rate": 150,
+      "price": 78000,
+      "description": "The 4 Series is BMW's stylish two-door - athletic handling, a driver-led cockpit, and a silhouette that stands out on the Accra ring road. Perfect for weekends, date nights, or any occasion where the drive itself is the reason for going out.",
+      "features": [
+        "Full service history",
+        "Automatic transmission",
+        "4 seats, driver-focused cockpit",
+        "Comprehensive insurance included",
+        "Weekend and event rates on request",
+        "Chauffeur option available"
+      ],
+      "image": "assets/img/fleet/BMW 4 Series.jpg"
+    }
+  ],
+  "meta": {
+    "updated": "2026-12-26",
+    "version": "1.0"
+  }
+}
